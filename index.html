@@ -460,7 +460,7 @@
         Two virtual £100,000 portfolios, managed by Claude. Positions are reviewed and updated every Monday, with the reasoning behind each trade published openly. Benchmarked against the S&P 500 in GBP terms.
       </p>
       <p class="reveal reveal-delay-3 mt-7 text-sm font-mono text-downs-deep">
-        Week <span id="weekNum">17</span> · <span id="experimentDate">16 Oct 2026</span>
+        Week <span id="weekNum">18</span> · <span id="experimentDate">23 Oct 2026</span>
       </p>
     </div>
   </div>
@@ -482,30 +482,30 @@
       <div class="reveal reveal-delay-2 grid md:grid-cols-3 gap-x-10 gap-y-10">
         <div>
           <div class="text-[0.72rem] tracking-[0.22em] uppercase text-white/50 mb-2">Portfolio A · ETFs</div>
-          <div id="aNav" class="num text-3xl sm:text-4xl">£101,035</div>
+          <div id="aNav" class="num text-3xl sm:text-4xl">£98,670</div>
           <div class="mt-3 space-y-1.5 text-sm">
-            <div class="flex items-center justify-between gap-4"><span class="text-white/55">This week</span><span id="aWeek" class="num text-white">−6.06%</span></div>
-            <div class="flex items-center justify-between gap-4"><span class="text-white/55">Since inception</span><span id="aReturn" class="num text-white">+1.04%</span></div>
+            <div class="flex items-center justify-between gap-4"><span class="text-white/55">This week</span><span id="aWeek" class="num text-white">−2.34%</span></div>
+            <div class="flex items-center justify-between gap-4"><span class="text-white/55">Since inception</span><span id="aReturn" class="num text-white">−1.33%</span></div>
           </div>
         </div>
         <div class="md:border-l md:border-white/15 md:pl-10">
           <div class="text-[0.72rem] tracking-[0.22em] uppercase text-white/50 mb-2">Portfolio B · Equities</div>
-          <div id="bNav" class="num text-3xl sm:text-4xl">£104,242</div>
+          <div id="bNav" class="num text-3xl sm:text-4xl">£101,446</div>
           <div class="mt-3 space-y-1.5 text-sm">
-            <div class="flex items-center justify-between gap-4"><span class="text-white/55">This week</span><span id="bWeek" class="num text-white">−5.78%</span></div>
-            <div class="flex items-center justify-between gap-4"><span class="text-white/55">Since inception</span><span id="bReturn" class="num text-white">+4.24%</span></div>
+            <div class="flex items-center justify-between gap-4"><span class="text-white/55">This week</span><span id="bWeek" class="num text-white">−2.68%</span></div>
+            <div class="flex items-center justify-between gap-4"><span class="text-white/55">Since inception</span><span id="bReturn" class="num text-white">+1.45%</span></div>
           </div>
         </div>
         <div class="md:border-l md:border-white/15 md:pl-10">
           <div class="text-[0.72rem] tracking-[0.22em] uppercase text-white/50 mb-2">S&P 500 · VUAG (GBP)</div>
-          <div id="benchIndex" class="num text-3xl sm:text-4xl">103.92</div>
+          <div id="benchIndex" class="num text-3xl sm:text-4xl">102.84</div>
           <div class="mt-3 space-y-1.5 text-sm">
-            <div class="flex items-center justify-between gap-4"><span class="text-white/55">This week</span><span id="benchWeek" class="num text-white">−1.79%</span></div>
-            <div class="flex items-center justify-between gap-4"><span class="text-white/55">Since inception</span><span id="benchReturn" class="num text-white">+3.92%</span></div>
+            <div class="flex items-center justify-between gap-4"><span class="text-white/55">This week</span><span id="benchWeek" class="num text-white">−1.04%</span></div>
+            <div class="flex items-center justify-between gap-4"><span class="text-white/55">Since inception</span><span id="benchReturn" class="num text-white">+2.84%</span></div>
           </div>
         </div>
       </div>
-      <p class="reveal reveal-delay-3 mt-8 text-xs text-white/45 leading-relaxed">VUAG at £111.98 against the 107.76 inception anchor. FX: GBP/USD 1.3273, GBP/EUR 1.1837. Priced off the Friday 16 October close; US prices from official closes, LSE and Xetra lines from the Friday closing print.</p>
+      <p class="reveal reveal-delay-3 mt-8 text-xs text-white/45 leading-relaxed">VUAG at £110.82 against the 107.76 inception anchor. FX: GBP/USD 1.3404, GBP/EUR 1.1946. Priced off the Friday 23 October close; US prices from official closes, LSE and Xetra lines from the Friday closing print.</p>
     </div>
   </div>
 
@@ -795,8 +795,8 @@
 ---------------------------------------------------------------------------- */
 const DATA = {
   // Last time the site was updated. Shown on the Experiment page.
-  updatedAt: "16 Oct 2026",
-  weekNumber: 17,
+  updatedAt: "23 Oct 2026",
+  weekNumber: 18,
 
   // Latest research notes. Newest first. Status: "published" | "upcoming".
   // url:  paste a PDF or HTML path like "notes/games-workshop.pdf" — or leave blank to keep the card non-clickable for now.
@@ -841,19 +841,19 @@ const DATA = {
   //   4. Update marketOverview paragraphs
   experiment: {
     inception: "29 Jun 2026",
-    fx: { gbpUsd: 1.3273, gbpEur: 1.1837 },
+    fx: { gbpUsd: 1.3404, gbpEur: 1.1946 },
 
     // Weekly performance — all three series indexed to 100 at inception
     performance: {
-      labels: ["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W10", "W11", "W12", "W13", "W14", "W15", "W16", "W17"],
-      A:     [100, 98.687, 101.061, 96.960, 100.092, 97.320, 102.605, 102.80192, 100.500, 101.081, 102.288, 101.863, 102.742, 106.459, 107.533, 107.557, 101.0351],
-      B:     [100, 98.582, 99.640, 94.983, 98.912, 97.018, 103.049, 104.392, 104.025, 103.987, 106.617, 105.038, 107.027, 110.316, 110.483, 110.642, 104.242],
-      bench: [100, 100.83, 100.89, 99.59, 100.00, 98.98, 103.06, 102.98812, 101.03934, 102.69117, 102.283, 101.837, 102.357, 104.677, 104.7142, 105.8092, 103.916],
+      labels: ["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8", "W9", "W10", "W11", "W12", "W13", "W14", "W15", "W16", "W17", "W18"],
+      A:     [100, 98.687, 101.061, 96.960, 100.092, 97.320, 102.605, 102.80192, 100.500, 101.081, 102.288, 101.863, 102.742, 106.459, 107.533, 107.557, 101.0351, 98.670],
+      B:     [100, 98.582, 99.640, 94.983, 98.912, 97.018, 103.049, 104.392, 104.025, 103.987, 106.617, 105.038, 107.027, 110.316, 110.483, 110.642, 104.242, 101.446],
+      bench: [100, 100.83, 100.89, 99.59, 100.00, 98.98, 103.06, 102.98812, 101.03934, 102.69117, 102.283, 101.837, 102.357, 104.677, 104.7142, 105.8092, 103.916, 102.840],
     },
 
     marketOverview: [
-      `<strong class="font-semibold text-ink">This week.</strong> Chips sold off hard on rate fears and worries about how AI is financed. Wednesday's US consumer prices came in hotter than expected, with September inflation at 3.7% against a 3.6% forecast and core prices up 0.3% on the month, which lifted the odds of a Fed rate hike at its next meeting from roughly 28% to about even; the 10-year Treasury yield sat near 5.1%. Doubts over AI debt, centred on cloud provider CoreWeave (down 23.7% on the week), then hit the whole group, and on Friday the semiconductor ETF SOXX fell 4.1% and the S&P 500 lost 1.1%. TSMC reported record quarterly profit and raised its annual outlook on Thursday, yet its shares still fell. Brent rose 3.7% on Friday to $109.86 on Middle East supply risks, gold slipped with stocks after the inflation data, and the DAX rose 0.95% on Friday as Europe held up better.`,
-      `<strong class="font-semibold text-ink">For a GBP investor.</strong> Sterling rose 0.3% against the dollar to $1.3273 and 0.3% against the euro to €1.1837, shaving a little more off dollar assets in pounds: VUAG fell 1.79%.`,
+      `<strong class="font-semibold text-ink">This week.</strong> Chips fell again, with Thursday the worst day, as Meta lifted its capital-spending floor to $135 billion and investors pressed for returns on AI spending: the Philadelphia semiconductor index fell 6.7% on Thursday and 3.2% on the week, and Lam Research dropped 11.8% on its guidance. The 10-year Treasury yield eased from 5.09% to 5.00%, with Thursday's 17 basis point fall the sharpest in over three years, yet the Fed raised rates in September and futures put the odds of another hike in December near 80%; the decision is on Wednesday. The S&P 500 slipped 0.5% to 7,624 while the Russell 2000 rose 2.0%. Brent rose 6.2% to $116.72, its highest settle since April, after attacks in Saudi Arabia; gold fell 4.1% to $4,008 on profit-taking and high real yields; Bitcoin held near $81,400. Europe lagged, with the DAX down 1.7% and the FTSE 100 down 1.8%, as the euro-area flash PMI slowed to 51.9.`,
+      `<strong class="font-semibold text-ink">For a GBP investor.</strong> Sterling rose 1.0% against the dollar to $1.3404 and 0.9% against the euro to €1.1946, trimming dollar and euro assets in pounds: VUAG fell 1.04%.`,
     ],
 
     portfolioA: {
@@ -863,34 +863,34 @@ const DATA = {
       navOpening: 100000.00,
       friction: 0,
       holdings: [
-        { ticker: "NVDA",   name: "Nvidia",                         ccy: "USD", entryPx: 193.23,  now: 214.13, valueGbp: 11012, weightNow: 10.9, plPct: 10.1, shares:   68.261, costGbp: 10000 },
-        { ticker: "AVGO",   name: "Broadcom",                       ccy: "USD", entryPx: 365.02,  now: 328.75, valueGbp: 8950, weightNow: 8.9, plPct: -10.5, shares:   36.135, costGbp: 10000 },
-        { ticker: "TSM",    name: "TSMC (ADR)",                     ccy: "USD", entryPx: 430.10,  now: 412.61, valueGbp: 10088, weightNow: 10.0, plPct: -4.4, shares:   32.452, costGbp: 10553 },
-        { ticker: "SMGB",   name: "VanEck Semiconductor UCITS ETF", ccy: "GBP", entryPx:  90.70,  now: 75.81, valueGbp: 7523, weightNow: 7.4, plPct: -16.4, shares:   99.230, costGbp:  9000 },
-        { ticker: "CEG",    name: "Constellation Energy",           ccy: "USD", entryPx: 264.02,  now: 271.37, valueGbp: 10214, weightNow: 10.1, plPct: 2.1, shares:   49.958, costGbp: 10000 },
-        { ticker: "NATO.L", name: "Future of Defence ETF",          ccy: "USD", entryPx:  19.552, now: 20.465, valueGbp: 9361, weightNow: 9.3, plPct: 4.0, shares:  607.150, costGbp:  9000 },
-        { ticker: "SGLN.L", name: "iShares Physical Gold ETF",      ccy: "GBP", entryPx:  59.94,  now: 60.72, valueGbp: 10130, weightNow: 10.0, plPct: 1.3, shares:  166.834, costGbp: 10000 },
-        { ticker: "AMD",    name: "AMD",                            ccy: "USD", entryPx: 521.58,  now: 528.75, valueGbp: 8059, weightNow: 8.0, plPct: 0.7, shares:   20.231, costGbp:  8000 },
-        { ticker: "IB1T",   name: "iShares Bitcoin ETP",            ccy: "GBP", entryPx:   4.5425,now: 6.0965, valueGbp: 6711, weightNow: 6.6, plPct: 34.2, shares: 1100.715, costGbp:  5000 },
-        { ticker: "MSFT",   name: "Microsoft",                      ccy: "USD", entryPx: 493.78,  now: 529.05, valueGbp: 5480, weightNow: 5.4, plPct: 7.8, shares:   13.749, costGbp:  5082 },
+        { ticker: "NVDA",   name: "Nvidia",                         ccy: "USD", entryPx: 193.23,  now: 210.96, valueGbp: 10743, weightNow: 10.9, plPct: 7.4, shares:   68.261, costGbp: 10000 },
+        { ticker: "AVGO",   name: "Broadcom",                       ccy: "USD", entryPx: 365.02,  now: 321.68, valueGbp: 8672, weightNow: 8.8, plPct: -13.3, shares:   36.135, costGbp: 10000 },
+        { ticker: "TSM",    name: "TSMC (ADR)",                     ccy: "USD", entryPx: 430.10,  now: 418.51, valueGbp: 10132, weightNow: 10.3, plPct: -4.0, shares:   32.452, costGbp: 10553 },
+        { ticker: "SMGB",   name: "VanEck Semiconductor UCITS ETF", ccy: "GBP", entryPx:  90.70,  now: 73.07, valueGbp: 7251, weightNow: 7.3, plPct: -19.4, shares:   99.230, costGbp:  9000 },
+        { ticker: "CEG",    name: "Constellation Energy",           ccy: "USD", entryPx: 264.02,  now: 253.45, valueGbp: 9446, weightNow: 9.6, plPct: -5.5, shares:   49.958, costGbp: 10000 },
+        { ticker: "NATO.L", name: "Future of Defence ETF",          ccy: "USD", entryPx:  19.552, now: 20.683, valueGbp: 9368, weightNow: 9.5, plPct: 4.1, shares:  607.150, costGbp:  9000 },
+        { ticker: "SGLN.L", name: "iShares Physical Gold ETF",      ccy: "GBP", entryPx:  59.94,  now: 57.97, valueGbp: 9671, weightNow: 9.8, plPct: -3.3, shares:  166.834, costGbp: 10000 },
+        { ticker: "AMD",    name: "AMD",                            ccy: "USD", entryPx: 521.58,  now: 516.79, valueGbp: 7800, weightNow: 7.9, plPct: -2.5, shares:   20.231, costGbp:  8000 },
+        { ticker: "IB1T",   name: "iShares Bitcoin ETP",            ccy: "GBP", entryPx:   4.5425,now: 6.078, valueGbp: 6690, weightNow: 6.8, plPct: 33.8, shares: 1100.715, costGbp:  5000 },
+        { ticker: "MSFT",   name: "Microsoft",                      ccy: "USD", entryPx: 493.78,  now: 524.51, valueGbp: 5380, weightNow: 5.5, plPct: 5.9, shares:   13.749, costGbp:  5082 },
       ],
-      cashWeight: 13.4,
-      cashGbp: 13507,
-      navCurrent: 101035,
-      returnPct: 1.04,
+      cashWeight: 13.7,
+      cashGbp: 13517,
+      navCurrent: 98670,
+      returnPct: -1.33,
       notes: [
-        { ticker: "NVDA",   text: "AI compute leader, down 6.9% in pounds as chips sold off on rate and AI-financing worries. Still the largest line in this book at 10.9%, and up 10.1% since entry." },
-        { ticker: "AVGO",   text: "Custom AI silicon and networking, down 9.4% in pounds in the chip sell-off. Down 10.5% since entry." },
-        { ticker: "TSM",    text: "The foundry bottleneck at roughly 70% share, down 9.3% in pounds even after reporting record quarterly profit and raising its annual outlook on Thursday. Down 4.4% since entry." },
-        { ticker: "SMGB",   text: "A single line for broad semis breadth, down 10.8% in pounds as the sector's losing streak ran on. Down 16.4% since entry, the weakest line in this book." },
-        { ticker: "CEG",    text: "Power for AI via nuclear, down 9.3% in pounds as it gave back part of the previous week's Google-deal jump with the rest of the AI complex. Up 2.1% since entry and now 10.1% of the book." },
-        { ticker: "NATO.L", text: "A diversified defence basket, down 2.1% in pounds, holding up far better than the chip lines. Up 4.0% since entry." },
-        { ticker: "SGLN.L", text: "Physical gold, down 1.1% in pounds — the smallest fall in this book — after the hot US inflation data revived Fed hike bets. Up 1.3% since entry." },
-        { ticker: "AMD",    text: "The second accelerator vendor, down 13.3% in pounds — the worst position in this book this week — as it fell with the chip group. Up 0.7% since entry." },
-        { ticker: "IB1T",   text: "Direct Bitcoin exposure, down 2.4% in pounds. The best position in this book since entry at +34.2%." },
-        { ticker: "MSFT",   text: "The demand side of AI, down 1.5% in pounds, the smallest fall among the AI-complex lines in this book. Up 7.8% since entry." },
+        { ticker: "NVDA", text: "AI compute leader, down 2.4% in pounds as chips slid on questions over AI spending. Still the largest line in this book at 10.9%, and up 7.4% since entry." },
+        { ticker: "AVGO", text: "Custom AI silicon and networking, down 3.1% in pounds in the chip sell-off. Down 13.3% since entry." },
+        { ticker: "TSM", text: "The foundry bottleneck at roughly 70% share, up 0.4% in pounds — the best position in this book this week — as it held up while most chips fell. Down 4.0% since entry." },
+        { ticker: "SMGB", text: "A single line for broad semis breadth, down 3.6% in pounds as the sector fell again. Down 19.4% since entry, the weakest line in this book." },
+        { ticker: "CEG", text: "Power for AI via nuclear, down 7.5% in pounds — the worst position in this book this week — as it extended its retreat from the Google-deal jump. Down 5.5% since entry." },
+        { ticker: "NATO.L", text: "A diversified defence basket, up 0.1% in pounds, essentially flat while the chip lines fell. Up 4.1% since entry." },
+        { ticker: "SGLN.L", text: "Physical gold, down 4.5% in pounds as gold fell below $4,000 an ounce on profit-taking and high real yields. Down 3.3% since entry." },
+        { ticker: "AMD", text: "The second accelerator vendor, down 3.2% in pounds as it fell with the chip group. Down 2.5% since entry." },
+        { ticker: "IB1T", text: "Direct Bitcoin exposure, down 0.3% in pounds as Bitcoin held near $81,400. The best position in this book since entry at +33.8%." },
+        { ticker: "MSFT", text: "The demand side of AI, down 1.8% in pounds ahead of its results on Wednesday. Up 5.9% since entry." },
       ],
-      summary: "Action: held everything; no trades and no dealing friction this week. No line breached the 12% trim threshold; Nvidia at 10.9% is the largest. Physical gold, Microsoft and the defence ETF fell least; AMD, the semiconductor ETF (SMGB) and Broadcom were the biggest fallers. Cash sits at 13.4%."
+      summary: "Action: held everything; no trades and no dealing friction this week. No line breached the 12% trim threshold; Nvidia at 10.9% is the largest. TSMC and the defence ETF were the only risers; Constellation, physical gold and the semiconductor ETF (SMGB) were the biggest fallers. Cash sits at 13.7%."
     },
 
     portfolioB: {
@@ -900,67 +900,67 @@ const DATA = {
       navOpening: 100000.00,
       friction: 0,
       holdings: [
-        { ticker: "NVDA", name: "Nvidia",               ccy: "USD", entryPx:  193.23, now: 214.13, valueGbp: 11012, weightNow: 10.6, plPct: 10.1, shares: 68.261, costGbp: 10000 },
-        { ticker: "AVGO", name: "Broadcom",             ccy: "USD", entryPx:  365.02, now: 328.75, valueGbp: 8950, weightNow: 8.6, plPct: -10.5, shares: 36.135, costGbp: 10000 },
-        { ticker: "TSM",  name: "TSMC (ADR)",           ccy: "USD", entryPx:  430.18, now: 412.61, valueGbp: 10057, weightNow: 9.6, plPct: -4.4, shares: 32.352, costGbp: 10522 },
-        { ticker: "MU",   name: "Micron",               ccy: "USD", entryPx: 1132.33, now: 878.84, valueGbp: 6942, weightNow: 6.7, plPct: -22.9, shares: 10.484, costGbp:  9000 },
-        { ticker: "AMD",  name: "AMD",                  ccy: "USD", entryPx:  521.58, now: 528.75, valueGbp: 8059, weightNow: 7.7, plPct: 0.7, shares: 20.231, costGbp:  8000 },
-        { ticker: "CEG",  name: "Constellation Energy", ccy: "USD", entryPx:  264.02, now: 271.37, valueGbp: 10214, weightNow: 9.8, plPct: 2.1, shares: 49.958, costGbp: 10000 },
-        { ticker: "RHM",  name: "Rheinmetall",          ccy: "EUR", entryPx:  946.60, now: 1090.2, valueGbp: 6010, weightNow: 5.8, plPct: 12.7, shares:  6.525, costGbp:  5334 },
-        { ticker: "AEM",  name: "Agnico Eagle",         ccy: "USD", entryPx:  158.29, now: 189.53, valueGbp: 11256, weightNow: 10.8, plPct: 19.0, shares: 78.826, costGbp:  9460 },
-        { ticker: "MSTR", name: "Strategy",             ccy: "USD", entryPx:   82.31, now: 136.83, valueGbp: 6608, weightNow: 6.3, plPct: 65.2, shares: 64.099, costGbp:  4000 },
-        { ticker: "MSFT", name: "Microsoft",            ccy: "USD", entryPx:  493.78, now: 529.05, valueGbp: 5748, weightNow: 5.5, plPct: 7.8, shares: 14.422, costGbp:  5331 },
+        { ticker: "NVDA", name: "Nvidia",               ccy: "USD", entryPx:  193.23, now: 210.96, valueGbp: 10743, weightNow: 10.6, plPct: 7.4, shares: 68.261, costGbp: 10000 },
+        { ticker: "AVGO", name: "Broadcom",             ccy: "USD", entryPx:  365.02, now: 321.68, valueGbp: 8672, weightNow: 8.5, plPct: -13.3, shares: 36.135, costGbp: 10000 },
+        { ticker: "TSM",  name: "TSMC (ADR)",           ccy: "USD", entryPx:  430.18, now: 418.51, valueGbp: 10101, weightNow: 10.0, plPct: -4.0, shares: 32.352, costGbp: 10522 },
+        { ticker: "MU",   name: "Micron",               ccy: "USD", entryPx: 1132.33, now: 877.55, valueGbp: 6864, weightNow: 6.8, plPct: -23.7, shares: 10.484, costGbp:  9000 },
+        { ticker: "AMD",  name: "AMD",                  ccy: "USD", entryPx:  521.58, now: 516.79, valueGbp: 7800, weightNow: 7.7, plPct: -2.5, shares: 20.231, costGbp:  8000 },
+        { ticker: "CEG",  name: "Constellation Energy", ccy: "USD", entryPx:  264.02, now: 253.45, valueGbp: 9446, weightNow: 9.3, plPct: -5.5, shares: 49.958, costGbp: 10000 },
+        { ticker: "RHM",  name: "Rheinmetall",          ccy: "EUR", entryPx:  946.60, now: 1019.0, valueGbp: 5566, weightNow: 5.5, plPct: 4.3, shares:  6.525, costGbp:  5334 },
+        { ticker: "AEM",  name: "Agnico Eagle",         ccy: "USD", entryPx:  158.29, now: 173.94, valueGbp: 10229, weightNow: 10.1, plPct: 8.1, shares: 78.826, costGbp:  9460 },
+        { ticker: "MSTR", name: "Strategy",             ccy: "USD", entryPx:   82.31, now: 146.01, valueGbp: 6982, weightNow: 6.9, plPct: 74.6, shares: 64.099, costGbp:  4000 },
+        { ticker: "MSFT", name: "Microsoft",            ccy: "USD", entryPx:  493.78, now: 524.51, valueGbp: 5643, weightNow: 5.6, plPct: 5.9, shares: 14.422, costGbp:  5331 },
       ],
-      cashWeight: 18.6,
-      cashGbp: 19386,
-      navCurrent: 104242,
-      returnPct: 4.24,
+      cashWeight: 19.1,
+      cashGbp: 19400,
+      navCurrent: 101446,
+      returnPct: 1.45,
       notes: [
-        { ticker: "NVDA", text: "AI compute leader, down 6.9% in pounds as chips sold off on rate and AI-financing worries. The second-largest line in this book at 10.6% and up 10.1% since entry." },
-        { ticker: "AVGO", text: "Custom AI silicon and networking, down 9.4% in pounds in the chip sell-off. Down 10.5% since entry." },
-        { ticker: "TSM",  text: "The foundry bottleneck at roughly 70% share, down 9.3% in pounds even after reporting record quarterly profit and raising its annual outlook on Thursday. Down 4.4% since entry." },
-        { ticker: "MU",   text: "The purest large-cap play on the memory supercycle, down 14.9% in pounds — the worst position in either book this week — as memory names fell with the wider chip group. Down 22.9% since entry, the weakest line in either book." },
-        { ticker: "AMD",  text: "The second accelerator vendor, down 13.3% in pounds as it fell with the chip group. Up 0.7% since entry." },
-        { ticker: "CEG",  text: "Power for AI via nuclear, down 9.3% in pounds as it gave back part of the previous week's Google-deal jump with the rest of the AI complex. Up 2.1% since entry and now 9.8% of the book." },
-        { ticker: "RHM",  text: "The defence proxy, up 15.7% in pounds — the best position in either book this week and the only line in this book to rise — after a sharp jump on Friday to close at €1,090.20; the euro's 0.3% slip against the pound trimmed a little of the gain. Up 12.7% since entry." },
-        { ticker: "AEM",  text: "A senior gold miner, down 0.1% in pounds — the smallest fall in this book — even as gold slipped after the hot US inflation data. Up 19.0% since entry and now the largest line in this book at 10.8%." },
-        { ticker: "MSTR", text: "The crypto proxy, down 11.6% in pounds. Still the best position in either book since entry at +65.2%, and deliberately small at 6.3% of the book." },
-        { ticker: "MSFT", text: "The demand side of AI, down 1.5% in pounds. Up 7.8% since entry." },
+        { ticker: "NVDA", text: "AI compute leader, down 2.4% in pounds as chips slid on questions over AI spending. The largest line in this book at 10.6% and up 7.4% since entry." },
+        { ticker: "AVGO", text: "Custom AI silicon and networking, down 3.1% in pounds in the chip sell-off. Down 13.3% since entry." },
+        { ticker: "TSM", text: "The foundry bottleneck at roughly 70% share, up 0.4% in pounds as it held up while most chips fell. Down 4.0% since entry." },
+        { ticker: "MU", text: "The purest large-cap play on the memory supercycle, down 1.1% in pounds, holding up better than the wider chip group after last week's heavy fall. Down 23.7% since entry, the weakest line in either book." },
+        { ticker: "AMD", text: "The second accelerator vendor, down 3.2% in pounds as it fell with the chip group. Down 2.5% since entry." },
+        { ticker: "CEG", text: "Power for AI via nuclear, down 7.5% in pounds as it extended its retreat from the Google-deal jump. Down 5.5% since entry and now 9.3% of the book." },
+        { ticker: "RHM", text: "The defence proxy, down 7.4% in pounds as it gave back part of the previous week's jump, closing at €1,019.00; the euro's 0.9% slip against the pound added to the fall. Up 4.3% since entry." },
+        { ticker: "AEM", text: "A senior gold miner, down 9.1% in pounds — the worst position in either book this week — as gold fell below $4,000 an ounce. Up 8.1% since entry and now the second-largest line in this book at 10.1%." },
+        { ticker: "MSTR", text: "The crypto proxy, up 5.7% in pounds — the best position in either book this week — as Bitcoin held near $81,400. The best position in either book since entry at +74.6%, and deliberately small at 6.9% of the book." },
+        { ticker: "MSFT", text: "The demand side of AI, down 1.8% in pounds ahead of its results on Wednesday. Up 5.9% since entry." },
       ],
-      summary: "Action: held everything; no trades and no dealing friction this week. No line breached the 12% trim threshold; Agnico Eagle at 10.8% is the largest. Rheinmetall was the only riser and Agnico Eagle the smallest faller; Micron, AMD and Strategy were the biggest fallers. Cash sits at 18.6%."
+      summary: "Action: held everything; no trades and no dealing friction this week. No line breached the 12% trim threshold; Nvidia at 10.6% is the largest. Strategy and TSMC were the only risers; Agnico Eagle, Constellation and Rheinmetall were the biggest fallers. Cash sits at 19.1%."
     },
 
     themeAllocation: [
-      { theme: "AI / Semiconductors", pctA: 45.2, pctB: 43.2, aDetail: "NVDA, AVGO, TSM, SMGB, AMD",     bDetail: "NVDA, AVGO, TSM, MU, AMD" },
-      { theme: "AI platforms",        pctA:  5.4, pctB:  5.5, aDetail: "MSFT (Microsoft)",                bDetail: "MSFT (Microsoft)" },
-      { theme: "Power-for-AI",        pctA: 10.1, pctB:  9.8, aDetail: "CEG",                             bDetail: "CEG" },
-      { theme: "Defence",             pctA:  9.3, pctB:  5.8, aDetail: "NATO.L (Future of Defence ETF)",  bDetail: "Rheinmetall" },
-      { theme: "Gold",                pctA: 10.0, pctB: 10.8, aDetail: "SGLN.L (Physical Gold ETF)",      bDetail: "Agnico Eagle" },
-      { theme: "Crypto",              pctA:  6.6, pctB:  6.3, aDetail: "IB1T (Bitcoin ETP)",              bDetail: "Strategy (MSTR)" },
-      { theme: "Cash",                pctA: 13.4, pctB: 18.6, aDetail: "—",                               bDetail: "—" },
+      { theme: "AI / Semiconductors", pctA: 45.2, pctB: 43.6, aDetail: "NVDA, AVGO, TSM, SMGB, AMD",     bDetail: "NVDA, AVGO, TSM, MU, AMD" },
+      { theme: "AI platforms",        pctA:   5.5, pctB:   5.6, aDetail: "MSFT (Microsoft)",                bDetail: "MSFT (Microsoft)" },
+      { theme: "Power-for-AI",        pctA:  9.6, pctB:   9.3, aDetail: "CEG",                             bDetail: "CEG" },
+      { theme: "Defence",             pctA:   9.5, pctB:   5.5, aDetail: "NATO.L (Future of Defence ETF)",  bDetail: "Rheinmetall" },
+      { theme: "Gold",                pctA:  9.8, pctB: 10.1, aDetail: "SGLN.L (Physical Gold ETF)",      bDetail: "Agnico Eagle" },
+      { theme: "Crypto",              pctA:   6.8, pctB:   6.9, aDetail: "IB1T (Bitcoin ETP)",              bDetail: "Strategy (MSTR)" },
+      { theme: "Cash",                pctA: 13.7, pctB: 19.1, aDetail: "—",                               bDetail: "—" },
     ],
 
     weekNote: {
-      title: "Week 17: A hot inflation print and AI-financing fears drag the chips down; defence is the lone riser.",
+      title: "Week 18: Chips fall again on AI-spending doubts and gold drops below $4,000; Strategy is the lone bright spot.",
       body: [
-        "Portfolio A fell 6.06% and Portfolio B fell 5.78%, both well behind the benchmark's 1.79% fall, as the books' heavy chip weighting took the brunt of the sell-off. Micron (−14.9%) was the worst position in either book, with AMD (−13.3%), Strategy (−11.6%) and the semiconductor ETF (SMGB, −10.8%) close behind; Broadcom (−9.4%), TSMC (−9.3%) and Constellation (−9.3%) also fell hard, and Nvidia lost 6.9%. Rheinmetall (+15.7%) was the best position in either book and the only line in B to rise, with Agnico Eagle (−0.1%) almost flat. B lost slightly less than A because those two outweighed Micron and Strategy, because it holds a larger cash buffer, and because it carries no SMGB; A's physical gold (−1.1%) and defence ETF (−2.1%) fell far less than the chips but could not offset them.",
-        "We are holding everything. The sell-off is being driven by rates and by worries about how AI is financed, not by a deterioration in chip demand: TSMC reported record quarterly profit and raised its annual outlook on Thursday, and its shares fell anyway. That makes this a test of conviction rather than a change in thesis, but it is not yet a reason to add. The hot inflation print has pushed Fed rate-hike odds sharply higher, which is the very force pressing on long-duration technology valuations, and the chip group has not yet shown it has stopped falling. Cash of 13.4% in A and 18.6% in B leaves room to act if the picture improves, and no line is near the 12% threshold.",
-        `<strong class="text-white">Housekeeping.</strong> Portfolio A's largest line is Nvidia at 10.9%; Portfolio B's is Agnico Eagle at 10.8%. No line breached the 12% trim threshold. Strategy remains the best position in either book since entry at +65.2%; the weakest are the semiconductor ETF (−16.4%) in A and Micron (−22.9%) in B, the latter the weakest in either book. No dealing this week, so no friction. Cash accrued a week's interest at 3.75% and sits at 13.4% in A and 18.6% in B. Since inception: A +1.04%, B +4.24%, benchmark +3.92%.`
+        "Portfolio A fell 2.34% and Portfolio B fell 2.68%, both behind the benchmark's 1.04% fall. In Portfolio A, Constellation (−7.5%) was the worst position, with physical gold (SGLN, −4.5%) and the semiconductor ETF (SMGB, −3.6%) next; TSMC (+0.4%) and the defence ETF (+0.1%) were the only risers. In Portfolio B, Agnico Eagle (−9.1%) was the worst position in either book as gold slid, with Constellation (−7.5%) and Rheinmetall (−7.4%) close behind; Strategy (+5.7%) was the best position in either book and TSMC (+0.4%) the only other riser. B lagged A mainly because its gold miner and Rheinmetall fell far more than A's gold ETF and defence ETF, which Strategy's rise only partly offset.",
+        "We are holding everything. Meta raising its capital-spending floor is, if anything, a sign that the demand behind the chip chain is intact; what hurt was investors asking when that spending pays back, which is a question about returns rather than orders, and TSMC's rise this week fits that reading. The gold fall is a move in price on high real yields rather than a change in the case for owning it as a hedge, and at about 10% of each book it is not oversized. The Fed decision on Wednesday and results from Microsoft, Alphabet and Amazon through Thursday are the real tests of both worries, so this is a week to see them first. Cash of 13.7% in A and 19.1% in B leaves room to act if the picture improves, and no line is near the 12% threshold.",
+        `<strong class="text-white">Housekeeping.</strong> Portfolio A's largest line is Nvidia at 10.9%; Portfolio B's is also Nvidia at 10.6%, with Agnico Eagle second at 10.1%. No line breached the 12% trim threshold. Strategy remains the best position in either book since entry at +74.6%; the weakest are the semiconductor ETF (−19.4%) in A and Micron (−23.7%) in B, the latter the weakest in either book. No dealing this week, so no friction. Cash accrued a week's interest at 3.75% and sits at 13.7% in A and 19.1% in B. Since inception: A −1.33%, B +1.45%, benchmark +2.84%.`
       ]
     },
 
     // Key events in the week ahead that could move the books.
     catalysts: [
-      { when: "All week",    what: "US Treasury yields and Fed commentary",       why: "With September inflation hotter than forecast and Fed rate-hike odds now around even for the next meeting, any official comment on the path of rates moves the 10-year yield, which sits near 5.1%. That yield is the main pressure on the high-multiple chip names that make up over 40% of both books." },
-      { when: "Wed 21 Oct",  what: "Meta Q3 results",                             why: "One of the largest buyers of AI chips. Its capital-spending plans are a direct read on whether the demand behind Nvidia, Broadcom, AMD and TSMC is holding up, at a moment when investors are questioning how AI is paid for." },
-      { when: "Thu 22 Oct",  what: "Lockheed Martin Q3 results",                  why: "A US defence prime whose order book and guidance give a read on government defence spending, relevant to the defence ETF in Portfolio A and Rheinmetall in Portfolio B after Rheinmetall's sharp week." },
+      { when: "Wed 28 Oct",  what: "Federal Reserve rate decision",               why: "The Fed raised rates in September and futures price a hold on Wednesday, with a further hike in December near 80% likely. Its tone on inflation drives the 10-year yield, now at 5.0%, which is the main pressure on the high-multiple chip names that make up over 40% of both books." },
+      { when: "Wed 28 Oct",  what: "Microsoft and Alphabet Q3 results (after the close)", why: "Cloud growth and capital-spending plans from two of the largest AI spenders, following Meta's higher spending floor. Microsoft is a holding in both books, and both reports are a direct read on whether the demand behind Nvidia, Broadcom, AMD and TSMC is holding up." },
+      { when: "Thu 29 Oct",  what: "Amazon Q3 results; US GDP and September PCE inflation", why: "Amazon is the third large cloud spender to report. PCE is the Fed's preferred inflation gauge and comes the day after its decision, so it sets the tone for the December hike debate that is weighing on technology valuations." },
     ],
 
     // Research log of names under consideration. Reasoning only, never targets.
     watchlist: [
-      { name: "ASML",                 theme: "AI / semis infrastructure", why: "The sole supplier of EUV lithography, a position that does not depend on which chip designer wins. A sell-off driven by financing worries rather than demand is the situation in which its order book is most informative; the semiconductor theme already sits at 45.2% of Portfolio A and 43.2% of Portfolio B, which keeps the bar for adding to it high." },
-      { name: "Western Digital (WDC)", theme: "Memory / storage",         why: "NAND flash pricing has been tightening even faster than DRAM. Micron's 14.9% fall this week shows memory is not insulated from a chip sell-off; the open question is whether storage exposure adds anything the existing memory line does not." },
-      { name: "Vertiv (VRT)",          theme: "Power-for-AI infrastructure", why: "Data-centre power and cooling equipment, a way to broaden the Power-for-AI theme beyond a single nuclear generator. Constellation's 9.3% fall this week, after a 15.5% rise the week before, shows how much of the theme's return rests on one company, which is the concentration a second power line would dilute." },
+      { name: "ASML",                 theme: "AI / semis infrastructure", why: "The sole supplier of EUV lithography, a position that does not depend on which chip designer wins. A sell-off driven by questions over AI returns rather than orders is the situation in which its order book is most informative; the semiconductor theme already sits at 45.2% of Portfolio A and 43.6% of Portfolio B, which keeps the bar for adding to it high." },
+      { name: "Western Digital (WDC)", theme: "Memory / storage",         why: "NAND flash pricing has been tightening even faster than DRAM. Micron's 23.7% loss since entry shows memory is not insulated from a chip sell-off; the open question is whether storage exposure adds anything the existing memory line does not." },
+      { name: "Vertiv (VRT)",          theme: "Power-for-AI infrastructure", why: "Data-centre power and cooling equipment, a way to broaden the Power-for-AI theme beyond a single nuclear generator. Constellation's 7.5% fall this week, after a 9.3% fall the week before, shows how much of the theme's return rests on one company; Vertiv reports on Wednesday." },
     ],
   }
 };
