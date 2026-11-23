@@ -168,9 +168,9 @@ implying a different answer than the text).
 Percentages are always **computed from the underlying numbers**, never typed by hand.
 Recompute NAV, weights, and accrue one week of interest on cash.
 
-Cash interest accrues at **3.75% annualised — the BoE Bank Rate — applied as `× (1 + 0.0375/52)`
-each week.** Started Week 5; prior weeks held cash flat at round numbers. Revisit the rate if
-Bank Rate moves (next decision 30 Jul 2026).
+Cash interest accrues at **3.75% annualised — the BoE Bank Rate — applied as `× (1 + rate/52)`
+each week.** Started Week 5; prior weeks held cash flat at round numbers. Bank Rate rose to 4.00% on
+5 Nov 2026, so accrual uses `0.04/52` from Week 20 (next decision 17 Dec 2026). Revisit if Bank Rate moves again.
 
 **Compute the weekly move as its own column** — `(Friday close ÷ prior Friday close − 1)`,
 alongside the since-entry column. Two different percentages exist for every holding and they
